@@ -13,7 +13,7 @@
 
 ## 🌐 Connect With Me
 
-* LinkedIn: [www.linkedin.com/in/aditya-devrath](http://www.linkedin.com/in/aditya-devrath)
+* LinkedIn: www.linkedin.com/in/aditya-devrath-
 * GitHub: https://github.com/adityadevrath4504
 
 ---
